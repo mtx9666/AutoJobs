@@ -1,0 +1,41 @@
+{
+    "indeed_email": "your_email@example.com",
+    "indeed_password": "your_password",
+    "profile": {
+        "first_name": "John",
+        "last_name": "Doe",
+        "phone": "+1234567890",
+        "location": "San Francisco, CA",
+        "resume_path": "resume.pdf",
+        "cover_letter_template": "Dear Hiring Manager,\n\nI am writing to express my interest in the position. With my background in software development and passion for technology, I believe I would be a valuable addition to your team.\n\nBest regards,\nJohn Doe"
+    },
+    "job_search": {
+        "keywords": [
+            "python developer",
+            "software engineer",
+            "data scientist",
+            "full stack developer",
+            "backend developer"
+        ],
+        "location": "Remote",
+        "job_type": "fulltime",
+        "experience_level": "mid",
+        "max_applications_per_day": 10,
+        "min_salary": 50000,
+        "exclude_companies": [
+            "amazon",
+            "facebook",
+            "google"
+        ]
+    },
+    "application_settings": {
+        "min_delay_between_applications": 30,
+        "max_delay_between_applications": 120,
+        "randomize_responses": true,
+        "skip_questions": [
+            "salary",
+            "availability",
+            "relocation"
+        ]
+    }
+}
